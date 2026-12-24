@@ -12,10 +12,12 @@ I build embedded and IoT hardware: sensors, microcontrollers, MQTT, and custom P
 | --- | --- | --- | --- |
 | [Smart Elderly Monitoring](https://github.com/jayanee-rs/smart-elderly-monitoring) | Detects falls, bed exits and room motion; alerts a Pi dashboard over MQTT | ESP32, MPU-6050, FSR, PIR, MQTT, Python | Live |
 | [Pico MPU-6050 3D IMU](https://github.com/jayanee-rs/pico-mpu6050-3d-imu) | Real-time 6-DOF orientation tracker using a Madgwick filter and 3D Matplotlib visualizer | RPi Pico, MPU-6050, MicroPython, Python, Matplotlib | Live |
-| 555 Night Beacon PCB | Custom PCB LED beacon, designed and fabricated end to end | 555 timer, EasyEDA, Gerber | Coming soon |
-| Pico CanSat | Team CanSat prototype logging gas, pressure and temperature | RPi Pico, MQ-2, BMP-280, MicroPython | Coming soon |
-| Cloud Robot Car | Robot car driven from a web page over the cloud | ESP8266, motor driver, HTML/JS | Coming soon |
 | [Li-Fi Audio Link](https://github.com/jayanee-rs/lifi-audio-link) | Sends audio over visible light with a laser diode and photodiode | Analog front end, amplifier | Live |
+
+| Pico CanSat | Team CanSat prototype logging gas, pressure and temperature | RPi Pico, MQ-2, BMP-280, MicroPython | Coming soon |
+
+| Cloud Robot Car | Robot car driven from a web page over the cloud | ESP8266, motor driver, HTML/JS | Coming soon |
+
 | Electronics Lab Notebook | Smaller builds: non-contact AC detector, BJT amplifiers, LTspice sims, HBT poster | BC547, LTspice | Coming soon |
 
 |
