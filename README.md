@@ -15,7 +15,7 @@ I build embedded and IoT hardware: sensors, microcontrollers, MQTT, and custom P
 | 555 Night Beacon PCB | Custom PCB LED beacon, designed and fabricated end to end | 555 timer, EasyEDA, Gerber | Coming soon |
 | Pico CanSat | Team CanSat prototype logging gas, pressure and temperature | RPi Pico, MQ-2, BMP-280, MicroPython | Coming soon |
 | Cloud Robot Car | Robot car driven from a web page over the cloud | ESP8266, motor driver, HTML/JS | Coming soon |
-| Li-Fi Audio Link | Sends audio over visible light with an LED and photodiode | Analog front end, amplifier | [View Repo](https://github.com/jayanee-rs/lifi-audio-link) |
+| [Li-Fi Audio Link](https://github.com/jayanee-rs/lifi-audio-link) | Sends audio over visible light with a laser diode and photodiode | Analog front end, amplifier | Live |
 | Electronics Lab Notebook | Smaller builds: non-contact AC detector, BJT amplifiers, LTspice sims, HBT poster | BC547, LTspice | Coming soon |
 
 |
